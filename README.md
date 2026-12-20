@@ -47,7 +47,7 @@ Alongside that, I'm building a **security-aware way of thinking** — networking
 
 </div>
 
-<sub>I'm still early in building a consistent commit habit — the graph is real, not padded. Expect it to fill in over time.</sub>
+
 
 <br/>
 
