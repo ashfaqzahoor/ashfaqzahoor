@@ -2,8 +2,8 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    # Runs daily at 00:15 UTC to avoid midnight queue delays
-    - cron: "15 0 * * *"
+    # Runs daily at 18:45 UTC (12:15 AM IST) to capture evening commits and avoid :00/:30 queue spikes
+    - cron: "45 18 * * *"
   workflow_dispatch: {}
   push:
     branches:
