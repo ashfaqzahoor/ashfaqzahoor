@@ -43,7 +43,7 @@ Alongside that, I'm building a **security-aware way of thinking** — networking
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashfaqzahoor&theme=tokyonight&hide_border=true&background=0D1117" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=ashfaqzahoor&theme=tokyonight&hide_border=true&background=0D1117" width="70%"/>
 
 </div>
 
